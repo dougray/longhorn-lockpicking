@@ -1,6 +1,6 @@
 // Generated from the Meetup iCal feed. Do not edit by hand --
 // scripts/update_meetings.py overwrites this file.
-// Last updated: 2026-12-10T00:04:43Z
+// Last updated: 2026-12-11T02:36:25Z
 window.LLC_MEETINGS = [
   {
     "start": "2026-12-12T19:00:00",
