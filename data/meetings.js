@@ -1,6 +1,6 @@
 // Generated from the Meetup iCal feed. Do not edit by hand --
 // scripts/update_meetings.py overwrites this file.
-// Last updated: 2026-12-11T02:36:25Z
+// Last updated: 2026-12-12T02:27:31Z
 window.LLC_MEETINGS = [
   {
     "start": "2026-12-12T19:00:00",
@@ -20,7 +20,7 @@ window.LLC_MEETINGS = [
   {
     "start": "2027-01-23T19:00:00",
     "title": "L.I Austin / Longhorn Lockpicking Club",
-    "url": "https://www.meetup.com/lockpick/events/rgxvhtykccbfc/"
+    "url": "https://www.meetup.com/lockpick/events/317786598/"
   },
   {
     "start": "2027-02-06T19:00:00",
